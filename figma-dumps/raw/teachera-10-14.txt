@@ -1,0 +1,47 @@
+const imgRectangle279 = "https://www.figma.com/api/mcp/asset/e0e81cc8-4112-45c9-a459-1bb67febbf82";
+const imgGroup2609 = "https://www.figma.com/api/mcp/asset/e437c4cc-64bf-4b5b-8426-dd1d56f6be80";
+const imgGroup = "https://www.figma.com/api/mcp/asset/4b8d4d7c-a4ff-45c4-9261-fc2643a7469f";
+const imgGroup1 = "https://www.figma.com/api/mcp/asset/917cd81d-8fab-476d-8176-777a0b6bb77c";
+const imgGroup2608 = "https://www.figma.com/api/mcp/asset/97b62f01-c7ec-4a91-96dd-595d1860b0ac";
+const imgMauseScrollIcon = "https://www.figma.com/api/mcp/asset/b3ecd352-65f1-4db0-b4ff-dbcf7d1361fc";
+
+export default function Hero() {
+  return (
+    <div className="contents relative size-full" data-name="HERO" data-node-id="10:14">
+      <div className="absolute contents left-0 top-0" data-name="HERO SECTION" data-node-id="5:115">
+        <div className="absolute h-[900px] left-0 top-0 w-[1440px]" data-node-id="5:69">
+          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgRectangle279} />
+        </div>
+        <div className="absolute flex h-[900px] items-center justify-center left-0 top-0 w-[1440px]">
+          <div className="-rotate-90 flex-none">
+            <div className="bg-[rgba(9,9,15,0.4)] h-[1440px] w-[900px]" data-node-id="5:103" />
+          </div>
+        </div>
+        <div className="absolute font-['Neutraface_2_Text:Book',sans-serif] leading-[normal] left-[calc(8.33%+51px)] not-italic text-[13px] text-white top-[821px] whitespace-nowrap" data-node-id="17:167">
+          <p className="mb-0">Deneyimi</p>
+          <p>keşfetmek için kaydırın</p>
+        </div>
+      </div>
+      <div className="absolute content-stretch flex flex-col gap-[16px] items-center left-[calc(25%+66.35px)] top-[427px]" data-name="hero_metin" data-node-id="5:106">
+        <div className="h-[16.887px] relative shrink-0 w-[232.318px]" data-node-id="5:105">
+          <img alt="" className="absolute block max-w-none size-full" src={imgGroup2609} />
+        </div>
+        <div className="h-[45.176px] relative shrink-0 w-[225.862px]" data-name="Group" data-node-id="5:57">
+          <img alt="" className="absolute block max-w-none size-full" src={imgGroup} />
+        </div>
+        <div className="h-[31.629px] relative shrink-0 w-[54.711px]" data-name="Group" data-node-id="5:53">
+          <img alt="" className="absolute block max-w-none size-full" src={imgGroup1} />
+        </div>
+        <div className="h-[30.321px] relative shrink-0 w-[507.7px]" data-node-id="5:104">
+          <img alt="" className="absolute block max-w-none size-full" src={imgGroup2608} />
+        </div>
+        <p className="font-['Neutraface_2_Text:Book',sans-serif] leading-[normal] not-italic relative shrink-0 text-[#eeebf5] text-[16px] text-center w-[587px] whitespace-pre-wrap" data-node-id="12:16">
+          Profesyonel eğitmenler ve özelleştirilmiş metodolojimiz ile İngilizce, İspanyolca, Almanca, İtalyanca, Fransızca ve Rusça gibi dilleri, Türkçe kullanmadan konuşarak öğrenebilirsiniz. Ücretsiz deneme derslerimize katılın, farkı görün!
+        </p>
+      </div>
+      <div className="absolute h-[34.3px] left-[139px] top-[820px] w-[22.11px]" data-name="mause_scroll_icon" data-node-id="10:10">
+        <img alt="" className="absolute block max-w-none size-full" src={imgMauseScrollIcon} />
+      </div>
+    </div>
+  );
+}

@@ -1,0 +1,123 @@
+const imgVuesaxLinearAdd = "https://www.figma.com/api/mcp/asset/e12a02ca-5f36-45a8-af85-d31f55bbed47";
+const imgVuesaxLinearCloseCircle = "https://www.figma.com/api/mcp/asset/a79a4af9-9ca5-45cb-aa85-aea21996cbbf";
+const imgVuesaxLinearSend = "https://www.figma.com/api/mcp/asset/2dfa11b8-37a7-40d0-852b-a0050170706f";
+
+function VuesaxLinearAdd({ className }: { className?: string }) {
+  return (
+    <div className={className || "relative size-[24px]"} data-name="vuesax/linear/add" data-node-id="14:5180">
+      <div className="absolute contents inset-0" data-name="vuesax/linear/add" data-node-id="14:5181">
+        <img alt="" className="absolute block max-w-none size-full" src={imgVuesaxLinearAdd} />
+      </div>
+    </div>
+  );
+}
+
+function VuesaxLinearCloseCircle({ className }: { className?: string }) {
+  return (
+    <div className={className || "relative size-[24px]"} data-name="vuesax/linear/close-circle" data-node-id="14:5151">
+      <div className="absolute contents inset-0" data-name="vuesax/linear/close-circle" data-node-id="14:5152">
+        <img alt="" className="absolute block max-w-none size-full" src={imgVuesaxLinearCloseCircle} />
+      </div>
+    </div>
+  );
+}
+
+export default function Frame() {
+  return (
+    <div className="content-stretch flex flex-col gap-[30px] items-center relative size-full" data-node-id="246:3136">
+      <div className="content-stretch flex items-center justify-center p-[10px] relative shrink-0 w-full" data-node-id="246:3135">
+        <p className="font-['Neutraface_2_Text:Bold',sans-serif] leading-[normal] not-italic relative shrink-0 text-[#09090f] text-[32px] text-center" data-node-id="109:148">
+          SIKÇA SORULAN SORULAR
+        </p>
+      </div>
+      <div className="content-stretch flex flex-col gap-[20px] items-start relative shrink-0 w-full" data-node-id="246:2955">
+        <div className="border-b-[0.3px] border-black border-solid content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="246:2956">
+          <div className="content-stretch flex items-center justify-between py-[20px] relative shrink-0 w-full" data-node-id="246:2957">
+            <p className="flex-[1_0_0] font-['Neutraface_2_Text:Demi',sans-serif] leading-[normal] min-h-px min-w-px not-italic relative text-[#09090f] text-[16px] whitespace-pre-wrap" data-node-id="246:2958">
+              1. Öğrenmek istediğim dili hiç bilmiyorum. Bu şekilde eğitimlerinize katılabilir miyim?
+            </p>
+            <div className="content-stretch flex items-center p-[10px] relative shrink-0" data-node-id="246:2959">
+              <VuesaxLinearAdd className="relative shrink-0 size-[24px]" />
+            </div>
+          </div>
+        </div>
+        <div className="border-b-[0.3px] border-black border-solid content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="246:2961">
+          <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="246:2962">
+            <div className="content-stretch flex items-center justify-between py-[20px] relative shrink-0 w-full" data-node-id="246:2963">
+              <p className="flex-[1_0_0] font-['Neutraface_2_Text:Demi',sans-serif] leading-[normal] min-h-px min-w-px not-italic relative text-[#09090f] text-[16px] whitespace-pre-wrap" data-node-id="246:2964">
+                2. Eğitimlerinizde Türkçe kullanılmıyor, dersleri nasıl anlayacağız? Öğretmenimizle nasıl iletişim kuracağız?
+              </p>
+              <div className="content-stretch flex items-center p-[10px] relative shrink-0" data-node-id="246:2965">
+                <VuesaxLinearCloseCircle className="relative shrink-0 size-[24px]" />
+              </div>
+            </div>
+            <div className="content-stretch flex items-center py-[10px] relative shrink-0 w-full" data-node-id="246:2967">
+              <p className="flex-[1_0_0] font-['Neutraface_2_Text:Book',sans-serif] leading-[normal] min-h-px min-w-px not-italic relative text-[#09090f] text-[16px] whitespace-pre-wrap">{`Teachera bünyesindeki tüm eğitmenler metodoloji eğitimlerine tabidir. Derslerde beden dili, illüstrasyonlar ve görsel materyaller yoğun olarak kullanılır. Bu sayede anadil kullanımından uzak durularak, dil öğreniminde sıkça karşılaşılan "öğrenme engelleri" önlenir. Ana dilinizi nasıl öğrendiğinizi düşünün; burada bunun daha sistematik haliyle eğitim alırsınız.`}</p>
+            </div>
+          </div>
+        </div>
+        <div className="border-b-[0.3px] border-black border-solid content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="246:2969">
+          <div className="content-stretch flex items-center justify-between py-[20px] relative shrink-0 w-full" data-node-id="246:2970">
+            <p className="flex-[1_0_0] font-['Neutraface_2_Text:Demi',sans-serif] leading-[normal] min-h-px min-w-px not-italic relative text-[#09090f] text-[16px] whitespace-pre-wrap" data-node-id="246:2971">
+              3. Ücretsiz deneme dersine katılabilir miyim?
+            </p>
+            <div className="content-stretch flex items-center p-[10px] relative shrink-0" data-node-id="246:2972">
+              <VuesaxLinearAdd className="relative shrink-0 size-[24px]" />
+            </div>
+          </div>
+        </div>
+        <div className="border-b-[0.3px] border-black border-solid content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="246:2974">
+          <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="246:2975">
+            <div className="content-stretch flex items-center justify-between py-[20px] relative shrink-0 w-full" data-node-id="246:2976">
+              <p className="flex-[1_0_0] font-['Neutraface_2_Text:Demi',sans-serif] leading-[normal] min-h-px min-w-px not-italic relative text-[#09090f] text-[16px] whitespace-pre-wrap" data-node-id="246:2977">
+                4. Seviyemizi nasıl öğrenebiliriz?
+              </p>
+              <div className="content-stretch flex items-center p-[10px] relative shrink-0" data-node-id="246:2978">
+                <VuesaxLinearCloseCircle className="relative shrink-0 size-[24px]" />
+              </div>
+            </div>
+            <div className="content-stretch flex items-center py-[10px] relative shrink-0 w-full" data-node-id="246:2980">
+              <p className="flex-[1_0_0] font-['Neutraface_2_Text:Book',sans-serif] leading-[normal] min-h-px min-w-px not-italic relative text-[#09090f] text-[16px] whitespace-pre-wrap" data-node-id="246:2981">
+                İlgili bağlantı üzerinden formu doldurarak yazılı sınavı hemen başlatabilir ve seviyenizi öğrenebilirsiniz. Eğitim paketi satın aldıktan sonra danışmanlarımız sizinle iletişime geçerek sözlü seviye tespit için eğitmenlerimizle bir randevu planlar. Bu değerlendirme sonucunda net seviyeniz belirlenmiş olur.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div className="border-b-[0.3px] border-black border-solid content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="246:2982">
+          <div className="content-stretch flex items-center justify-between py-[20px] relative shrink-0 w-full" data-node-id="246:2983">
+            <p className="flex-[1_0_0] font-['Neutraface_2_Text:Demi',sans-serif] leading-[normal] min-h-px min-w-px not-italic relative text-[#09090f] text-[16px] whitespace-pre-wrap" data-node-id="246:2984">
+              5. Eğitimler sadece yerli konuşmacılar tarafından mı veriliyor?
+            </p>
+            <div className="content-stretch flex items-center p-[10px] relative shrink-0" data-node-id="246:2985">
+              <VuesaxLinearAdd className="relative shrink-0 size-[24px]" />
+            </div>
+          </div>
+        </div>
+        <div className="border-b-[0.3px] border-black border-solid content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="246:2987">
+          <div className="content-stretch flex items-center justify-between py-[20px] relative shrink-0 w-full" data-node-id="246:2988">
+            <p className="flex-[1_0_0] font-['Neutraface_2_Text:Demi',sans-serif] leading-[normal] min-h-px min-w-px not-italic relative text-[#09090f] text-[16px] whitespace-pre-wrap" data-node-id="246:2989">
+              6. Eğitmenlerinizin yeterliliğinden nasıl emin olabilirim?
+            </p>
+            <div className="content-stretch flex items-center p-[10px] relative shrink-0" data-node-id="246:2990">
+              <VuesaxLinearAdd className="relative shrink-0 size-[24px]" />
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className="bg-[#09090f] content-stretch flex gap-[5px] h-[40px] items-center justify-center px-[20px] py-[10px] relative rounded-[100px] shrink-0" data-name="button" data-node-id="109:177">
+        <p className="font-['Neutraface_2_Text:Demi',sans-serif] leading-[normal] not-italic relative shrink-0 text-[14px] text-white" data-node-id="109:178">
+          Tümünü Gör
+        </p>
+        <div className="flex items-center justify-center relative shrink-0">
+          <div className="-scale-y-100 flex-none rotate-180">
+            <div className="relative size-[16px]" data-name="vuesax/linear/send" data-node-id="109:179">
+              <div className="absolute contents inset-0" data-name="vuesax/linear/send" data-node-id="I109:179;14:1052">
+                <img alt="" className="absolute block max-w-none size-full" src={imgVuesaxLinearSend} />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}

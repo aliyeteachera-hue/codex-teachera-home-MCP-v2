@@ -1,0 +1,31 @@
+const imgSocratesBackground = "https://www.figma.com/api/mcp/asset/cbedf844-7d02-48cf-a99b-678f0d652108";
+const imgSocrates1 = "https://www.figma.com/api/mcp/asset/33d0424a-b30d-4d31-9fee-90fc81225561";
+const imgVuesaxLinearSend = "https://www.figma.com/api/mcp/asset/0a0f18c8-2f57-44d7-a58d-7c2f7d83b8ba";
+
+export default function Group() {
+  return (
+    <div className="contents relative size-full" data-node-id="81:142">
+      <div className="absolute bg-[#f2f1eb] h-[651.468px] left-[calc(8.33%+69px)] rounded-[6px] top-[2127.11px] w-[498.929px]" data-node-id="68:1469" />
+      <div className="absolute h-[398.031px] left-[calc(8.33%+69px)] top-[2213.71px] w-[498.929px]" data-name="socrates_background" data-node-id="68:1470">
+        <div className="absolute inset-0 overflow-hidden pointer-events-none">
+          <img alt="" className="absolute h-[230.75%] left-[0.18%] max-w-none top-[-32.15%] w-[103.17%]" src={imgSocratesBackground} />
+        </div>
+      </div>
+      <div className="absolute bg-[#69242f] h-[360px] left-[calc(8.33%+69px)] rounded-tl-[6px] rounded-tr-[6px] top-[2127px] w-[499px]" data-node-id="81:181" />
+      <div className="absolute h-[920px] left-[calc(8.33%+69px)] top-[2085px] w-[515.613px]" data-name="socrates 1" data-node-id="81:117">
+        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgSocrates1} />
+      </div>
+      <div className="absolute bg-[#09090f] h-[188px] left-[calc(8.33%+69.07px)] opacity-70 rounded-bl-[6px] rounded-br-[6px] top-[2591px] w-[499px]" data-node-id="81:118" />
+      <div className="absolute font-['Neutraface_2_Text:Bold',sans-serif] leading-[normal] left-[calc(8.33%+116.67px)] not-italic text-[#eeebf5] text-[0px] top-[2174.78px] whitespace-nowrap" data-node-id="68:1414">
+        <p className="mb-0 text-[32px]">ONLİNE</p>
+        <p className="font-['Neutraface_2_Text:Book',sans-serif] text-[20px]">Eğitim</p>
+      </div>
+      <p className="absolute font-['Neutraface_2_Text:Demi',sans-serif] leading-[22px] left-[calc(8.33%+116.67px)] not-italic text-[#eeebf5] text-[16px] top-[2623px] w-[364.663px] whitespace-pre-wrap" data-node-id="68:1413">{`Teachera, yüz yüze eğitimdeki başarısını online ortama da taşıyor. Online derslerimizde aynı kalite, verim ve etkili öğrenme yöntemlerini sunuyoruz. `}</p>
+      <div className="absolute bg-[#09090f] border-[#eeebf5] border-[0.3px] border-solid content-stretch flex gap-[10px] h-[40px] items-center justify-center left-[calc(8.33%+117px)] opacity-70 px-[30px] py-[20px] rounded-[4px] top-[2708px] w-[132px]" data-node-id="68:1417">
+        <p className="font-['Neutraface_2_Text:Demi',sans-serif] leading-[normal] not-italic relative shrink-0 text-[#eeebf5] text-[14px]" data-node-id="68:1418">
+          Planları Gör
+        </p>
+      </div>
+    </div>
+  );
+}

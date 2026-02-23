@@ -1,0 +1,48 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+MAX_BYTES=$((95 * 1024 * 1024)) # 95MB (below GitHub 100MB hard limit)
+
+format_mb() {
+  awk -v b="$1" 'BEGIN { printf "%.2fMB", b/1024/1024 }'
+}
+
+violations=0
+
+while read -r local_ref local_sha remote_ref remote_sha; do
+  [ -z "${local_ref:-}" ] && continue
+
+  if [ "$local_sha" = "0000000000000000000000000000000000000000" ]; then
+    continue
+  fi
+
+  if [ "$remote_sha" = "0000000000000000000000000000000000000000" ]; then
+    range="$local_sha"
+  else
+    range="$remote_sha..$local_sha"
+  fi
+
+  while IFS= read -r obj; do
+    [ -z "$obj" ] && continue
+    sha=${obj%% *}
+    path=${obj#* }
+
+    if [ "$sha" = "$path" ]; then
+      continue
+    fi
+
+    type=$(git cat-file -t "$sha" 2>/dev/null || true)
+    [ "$type" != "blob" ] && continue
+
+    size=$(git cat-file -s "$sha")
+    if [ "$size" -gt "$MAX_BYTES" ]; then
+      echo "[pre-push] Blocked: blob exceeds 95MB: $path ($(format_mb "$size"))"
+      violations=1
+    fi
+  done < <(git rev-list --objects "$range")
+done
+
+if [ "$violations" -ne 0 ]; then
+  echo "[pre-push] Push aborted. Remove large files from history or use Git LFS."
+  exit 1
+fi

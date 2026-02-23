@@ -1,0 +1,28 @@
+const imgEllipse193 = "https://www.figma.com/api/mcp/asset/da44a96b-3140-457f-9628-fd0f4bdefdbd";
+const imgVuesaxLinearSend = "https://www.figma.com/api/mcp/asset/616bda1b-a25a-4ebf-8951-56a466bd0616";
+
+export default function Group() {
+  return (
+    <div className="contents relative size-full" data-node-id="68:903">
+      <div className="absolute flex h-[618.125px] items-center justify-center left-[calc(25%+91px)] top-[3084.21px] w-[501.902px]">
+        <div className="flex-none rotate-[-6.15deg]">
+          <div className="bg-white h-[574px] rounded-[6px] w-[443px]" data-node-id="68:891" />
+        </div>
+      </div>
+      <div className="absolute flex h-[38.742px] items-center justify-center left-[calc(25%+122.72px)] top-[3205.87px] w-[140.77px]">
+        <div className="flex-none rotate-[-6.15deg]">
+          <p className="font-['Luxury:Gold',sans-serif] leading-[normal] not-italic relative text-[#09090f] text-[24px]" data-node-id="68:892">İNGİLİZCE</p>
+        </div>
+      </div>
+      <div className="absolute flex h-[67.165px] items-center justify-center left-[calc(25%+115.44px)] top-[3149.61px] w-[39.662px]">
+        <div className="flex-none rotate-[-6.15deg]">
+          <p className="font-['Luxury:Diamond',sans-serif] leading-[normal] not-italic relative text-[#09090f] text-[64px]" data-node-id="68:893">1</p>
+        </div>
+      </div>
+      <div className="absolute flex items-center justify-center left-[calc(41.67%+66.03px)] size-[288.542px] top-[3129.72px]"><div className="flex-none rotate-[-6.15deg]"><div className="relative size-[262px]" data-node-id="68:894"><img alt="" className="absolute block max-w-none size-full" height="262" src={imgEllipse193} width="262" /></div></div></div>
+      <div className="absolute flex h-[54.222px] items-center justify-center left-[calc(33.33%+71.79px)] top-[3614.25px] w-[138.506px]">
+        <div className="flex-none rotate-[-6.15deg]"><div className="bg-[#e51e25] border border-black border-solid content-stretch flex gap-[5px] h-[40px] items-center justify-center px-[20px] py-[10px] relative rounded-[100px]" data-node-id="68:992"><p className="font-['Neutraface_2_Text:Demi',sans-serif] leading-[normal] not-italic relative shrink-0 text-[14px] text-white" data-node-id="68:993">Fiyatları Gör</p><img alt="" className="size-[16px]" src={imgVuesaxLinearSend} /></div></div>
+      </div>
+    </div>
+  );
+}

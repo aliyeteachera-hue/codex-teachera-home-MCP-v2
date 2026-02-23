@@ -1,0 +1,63 @@
+const imgPandakids2 = "https://www.figma.com/api/mcp/asset/53356d03-1060-467d-a363-338d208cd77a";
+const imgGroup = "https://www.figma.com/api/mcp/asset/0d0f0730-b608-4a13-ada1-ef4f8aa723da";
+const imgGroup1 = "https://www.figma.com/api/mcp/asset/f8b70f5e-4c60-4d0a-986f-a831823b4728";
+const imgVuesaxLinearSend = "https://www.figma.com/api/mcp/asset/709d24c4-5f4f-499b-8a34-77964170b9c1";
+const imgGreen = "https://www.figma.com/api/mcp/asset/30c12c2d-4de6-4e90-85e0-7b2339ee1565";
+
+export default function Teacherakids() {
+  return (
+    <div className="contents relative size-full" data-name="teacherakids" data-node-id="108:235">
+      <div className="absolute h-[915px] left-0 top-[3850px] w-[1440px]" data-name="pandakids2" data-node-id="108:234">
+        <img alt="" className="absolute block max-w-none size-full" height="915" src={imgPandakids2} width="1440" />
+      </div>
+      <div className="-translate-x-1/2 absolute h-[101px] left-[calc(50%+0.5px)] overflow-clip top-[3947px] w-[223px]" data-name="teacherakidslogo" data-node-id="104:184">
+        <div className="absolute inset-[57.58%_19.74%_0.02%_19.94%]" data-name="Group" data-node-id="104:185">
+          <img alt="" className="absolute block max-w-none size-full" src={imgGroup} />
+        </div>
+        <div className="absolute inset-[0_-0.01%_55.38%_0]" data-name="Group" data-node-id="104:190">
+          <img alt="" className="absolute block max-w-none size-full" src={imgGroup1} />
+        </div>
+      </div>
+      <div className="absolute font-['Neutraface_2_Text:Demi',sans-serif] leading-[normal] left-[calc(58.33%-23px)] not-italic text-[18px] text-white top-[4378px] w-[489px] whitespace-pre-wrap" data-node-id="85:194">
+        <p className="mb-0">
+          TEACHERA Dil Okulu, 7–12 yaş arası çocuklara İngilizce, İspanyolca ve Almanca eğitimleri sunar.
+          <br aria-hidden="true" />
+          Konuşarak ve yaşayarak öğrenmeye dayalı yaklaşımımızla, dil öğrenme sürecini eğlenceli ve etkili hale getiriyoruz.
+          <br aria-hidden="true" />
+          <br aria-hidden="true" />
+        </p>
+        <p>Birebir ve grup ders seçenekleriyle her öğrencinin ihtiyacına uygun bir öğrenme ortamı sunuyoruz. Çocuklarımızı geleceğe hazırlarken, siz de bizimle iletişime geçip deneme dersi talep edebilirsiniz.</p>
+      </div>
+      <div className="absolute bg-[#334e48] border border-[rgba(238,235,245,0.49)] border-solid content-stretch flex gap-[5px] h-[40px] items-center justify-center left-[calc(58.33%-23px)] px-[20px] py-[10px] rounded-[100px] top-[4606px]" data-name="button" data-node-id="108:213">
+        <p className="font-['Neutraface_2_Text:Demi',sans-serif] leading-[normal] not-italic relative shrink-0 text-[14px] text-white" data-node-id="108:214">
+          Fiyatları Gör
+        </p>
+        <div className="flex items-center justify-center relative shrink-0">
+          <div className="-scale-y-100 flex-none rotate-180">
+            <div className="relative size-[16px]" data-name="vuesax/linear/send" data-node-id="108:215">
+              <div className="absolute contents inset-0" data-name="vuesax/linear/send" data-node-id="I108:215;14:1052">
+                <img alt="" className="absolute block max-w-none size-full" src={imgVuesaxLinearSend} />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className="absolute contents left-[calc(58.33%+59px)] top-[4036px]" data-name="kidsdil" data-node-id="108:229">
+        <div className="absolute left-[calc(58.33%+59px)] size-[312px] top-[4036px]" data-name="green" data-node-id="108:225">
+          <div className="absolute inset-[-3.85%_-8.97%_-8.97%_-3.85%]">
+            <img alt="" className="block max-w-none size-full" src={imgGreen} />
+          </div>
+        </div>
+        <p className="absolute font-['Luxury:Gold',sans-serif] leading-[normal] left-[calc(66.67%+26px)] not-italic text-[#d4ef69] text-[24px] top-[4121px]" data-node-id="107:200">
+          İNGİLİZCE
+        </p>
+        <p className="absolute font-['Luxury:Gold',sans-serif] leading-[normal] left-[calc(66.67%+2px)] not-italic text-[#d4ef69] text-[24px] top-[4180px]" data-node-id="107:202">
+          İSPANYOLCA
+        </p>
+        <p className="absolute font-['Luxury:Gold',sans-serif] leading-[normal] left-[calc(66.67%+21px)] not-italic text-[#d4ef69] text-[24px] top-[4239px]" data-node-id="107:203">
+          ALMANCA
+        </p>
+      </div>
+    </div>
+  );
+}

@@ -1,0 +1,23 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+MAX_BYTES=$((10 * 1024 * 1024)) # 10MB
+
+format_mb() {
+  awk -v b="$1" 'BEGIN { printf "%.2fMB", b/1024/1024 }'
+}
+
+violations=0
+
+while IFS= read -r -d '' file; do
+  size=$(git cat-file -s ":$file" 2>/dev/null || echo 0)
+  if [ "$size" -gt "$MAX_BYTES" ]; then
+    echo "[pre-commit] Blocked: staged file exceeds 10MB: $file ($(format_mb "$size"))"
+    violations=1
+  fi
+done < <(git diff --cached --name-only --diff-filter=ACMR -z)
+
+if [ "$violations" -ne 0 ]; then
+  echo "[pre-commit] Commit aborted. Reduce file size or use Git LFS for large assets."
+  exit 1
+fi

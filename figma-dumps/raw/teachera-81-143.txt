@@ -1,0 +1,37 @@
+const imgSocratesBookBackground1 = "https://www.figma.com/api/mcp/asset/c8528924-0a2e-4d6a-9928-30c7f35b855d";
+const imgSocratesBook = "https://www.figma.com/api/mcp/asset/946cf5f9-23ce-41a4-a7e2-442d92bfd8c4";
+const imgSocratesBookBackground = "https://www.figma.com/api/mcp/asset/76d98612-ae54-4813-852f-e4114c69592d";
+const imgVuesaxLinearSend = "https://www.figma.com/api/mcp/asset/dd4cca2e-e9b3-4ac9-a8ac-9b16241548c4";
+
+export default function Group() {
+  return (
+    <div className="contents relative size-full" data-node-id="81:143">
+      <div className="absolute contents left-[calc(50%+32.93px)] top-[2213.71px]" data-name="Mask group" data-node-id="81:180">
+        <div className="absolute h-[1589.344px] left-[calc(41.67%+48.08px)] mask-alpha mask-intersect mask-no-clip mask-no-repeat mask-position-[104.854px_455.7px] mask-size-[498.929px_398.031px] top-[1758.01px] w-[794.672px]" data-name="socrates_book_background" data-node-id="81:177" style={{ maskImage: `url('${imgSocratesBookBackground}')` }}>
+          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgSocratesBookBackground1} />
+        </div>
+      </div>
+      <div className="absolute bg-[#c95748] h-[360px] left-[calc(50%+33px)] rounded-tl-[6px] rounded-tr-[6px] top-[2127px] w-[499px]" data-node-id="81:144" />
+      <div className="absolute h-[688.014px] left-[calc(58.33%+10.67px)] top-[2144.12px] w-[526.736px]" data-name="socrates_book" data-node-id="81:178">
+        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgSocratesBook} />
+      </div>
+      <div className="absolute bg-[#09090f] h-[188px] left-[calc(50%+32px)] opacity-70 rounded-bl-[6px] rounded-br-[6px] top-[2591px] w-[499px]" data-node-id="81:147" />
+      <p className="absolute font-['Neutraface_2_Text:Demi',sans-serif] leading-[22px] left-[calc(50%+79.92px)] not-italic text-[#eeebf5] text-[16px] top-[2623px] w-[426px] whitespace-pre-wrap" data-node-id="81:148">
+        Teachera, MEB onaylı bir dil okuludur.
+        <br aria-hidden="true" />
+        Konya’da yüz yüze, Türkiye genelinde online eğitim sunar.
+        <br aria-hidden="true" />
+        Uzman eğitmenlerle, öğrencilerini akıcı konuşmaya hazırlar.
+      </p>
+      <div className="absolute bg-[#09090f] border-[#eeebf5] border-[0.3px] border-solid content-stretch flex gap-[10px] h-[40px] items-center justify-center left-[calc(50%+80px)] opacity-70 px-[30px] py-[20px] rounded-[4px] top-[2708px] w-[132px]" data-node-id="81:149">
+        <p className="font-['Neutraface_2_Text:Demi',sans-serif] leading-[normal] not-italic relative shrink-0 text-[#eeebf5] text-[14px]" data-node-id="81:150">
+          Bilgi Al
+        </p>
+      </div>
+      <div className="absolute font-['Neutraface_2_Text:Bold',sans-serif] leading-[normal] left-[calc(50%+79.81px)] not-italic text-[#eeebf5] text-[0px] top-[2174.78px] whitespace-nowrap" data-node-id="81:152">
+        <p className="mb-0 text-[32px]">YÜZ YÜZE</p>
+        <p className="font-['Neutraface_2_Text:Book',sans-serif] text-[20px]">Eğitim</p>
+      </div>
+    </div>
+  );
+}
